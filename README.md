@@ -1,8 +1,14 @@
 # Hands-on Project Portfolio
 
-- **[Electronic Nose](https://github.com/MichaelMa0102/electronic_nose)** — ESP32-S3 and BME688 sensor prototype with wiring, serial-data capture and recorded orange-peel trials.
+- **[Electronic Nose](#electronic-nose)** — ESP32-S3 and BME688 sensor prototype with wiring, serial-data capture and recorded orange-peel trials.
 - **[OdorPrinter](#odorprinter)** — computational prototype for fitting odor recipes from a limited set of sources.
-- **[RelayJar](#relayjar)** — two-handed practice prototype with exterior CAD and a simulated Lighthouse feedback interface.
+- **[RelayJar](#relayjar)** — two-handed practice prototype with interactive CAD and a playable lid-turning game.
+
+## Electronic Nose
+
+Jinchao Ma built an experimental electronic nose using an ESP32-S3 and a Bosch BME688. He wired and programmed the prototype to record gas resistance, humidity, temperature, and pressure during orange-peel exposure. An AI-assisted retrospective analysis found that gas resistance decreased in all ten recorded orange-peel trials, with a median drop of 65.6%. Planned follow-up tests include dry blanks and humidity controls before evaluating odor classification.
+
+[Trial observations, hardware details, and source records](https://github.com/MichaelMa0102/electronic_nose#orange-peel-trials)
 
 ## OdorPrinter
 
@@ -16,9 +22,11 @@ The benchmark evaluates modeled composition against reported chemical profiles. 
 
 ## RelayJar
 
-RelayJar is a student team prototype for a two-handed practice task. One hand steadies the container while the other turns its lid. The team built a paper grip mockup and small fit samples and used a browser simulation to explore feedback for a practice session.
+RelayJar is a student team prototype for a two-handed practice task. One hand steadies the container while the other turns its lid. The team built a paper grip mockup, made CAD models and 3D-printed fit samples, and designed games that use lid rotation as input. The display moved from the jar to a separate screen, and the team explored a Bluetooth connection in simulation.
 
 **Jinchao Ma's role.** Jinchao is the team's captain and leads the systems and verification work. This includes defining how to check grip, rotation and repetition counting and planning a comparison against a conventional container. The CAD and interaction prototype are team work. Codex assisted with development documentation, web presentation and CAD visuals.
+
+[Explore the project website and interactive CAD model](https://michaelma0102.github.io/relayjar-site/) or [play RelayJar Harbor](https://michaelma0102.github.io/relayjar-harbor/). The browser demo lets players steer through buoys, dock, and collect drifting lights.
 
 ### Prototype evidence
 
