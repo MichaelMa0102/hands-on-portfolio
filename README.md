@@ -6,9 +6,13 @@
 
 ## Electronic Nose
 
-Jinchao Ma built an experimental electronic nose using an ESP32-S3 and a Bosch BME688. He wired and programmed the prototype to record gas resistance, humidity, temperature, and pressure during orange-peel exposure. An AI-assisted retrospective analysis found that gas resistance decreased in all ten recorded orange-peel trials, with a median drop of 65.6%. Planned follow-up tests include dry blanks and humidity controls before evaluating odor classification.
+Jinchao Ma built an experimental electronic nose using an ESP32-S3 and a Bosch BME688. He wired and programmed the prototype to record gas resistance, humidity, temperature, and pressure during orange-peel exposure. An AI-assisted retrospective analysis found that gas resistance decreased in all ten recorded orange-peel trials, with a median drop of 65.6%.
 
-[Trial observations, hardware details, and source records](https://github.com/MichaelMa0102/electronic_nose#orange-peel-trials)
+| Hardware CAD layout (top view) | Expected V2 bench assembly (CAD render) |
+| --- | --- |
+| ![Top-down CAD layout of the V2 electronic nose](images/electronic-nose-v2-top-view.png) | ![Isometric CAD render of the planned V2 bench assembly](images/electronic-nose-v2-assembly.png) |
+
+[Hardware documentation and source records](https://github.com/MichaelMa0102/electronic_nose#v2-hardware-design) · [Orange-peel trial results](https://github.com/MichaelMa0102/electronic_nose#orange-peel-trials)
 
 ## OdorPrinter
 
