@@ -6,7 +6,9 @@
 
 ## Electronic Nose
 
-Jinchao Ma built an experimental electronic nose using an ESP32-S3 and a Bosch BME688. He wired and programmed the prototype to record gas resistance, humidity, temperature, and pressure during orange-peel exposure. An AI-assisted retrospective analysis found that gas resistance decreased in all ten recorded orange-peel trials, with a median drop of 65.6%.
+Jinchao Ma designed the orange-peel experiment and built the electronic nose. He chose the ESP32-S3 and Bosch BME688, assembled and debugged the circuit, and wrote the serial logging program. He recorded gas resistance, humidity, temperature, and pressure as he introduced and removed orange peel.
+
+Jinchao used Codex, an AI assistant, to calculate the change in gas resistance for each trial. He reviewed the results alongside the sensor readings. Gas resistance fell in all ten recorded trials, with a median drop of 65.6%.
 
 | Hardware CAD layout (top view) | Expected V2 bench assembly (CAD render) |
 | --- | --- |
@@ -16,7 +18,9 @@ Jinchao Ma built an experimental electronic nose using an ESP32-S3 and a Bosch B
 
 ## OdorPrinter
 
-After studying PCA and singular value decomposition at Penn ESAP, Jinchao Ma proposed using a fixed set of ingredients to approximate many target scents. He asked which parts of that idea could be tested computationally before a lab experiment. The offline prototype encodes odor profiles and calculates mixture recipes. Codex assisted with the feasibility research, implementation and benchmark analysis.
+After studying PCA and singular value decomposition at Penn ESAP, Jinchao Ma designed OdorPrinter to explore how closely a fixed set of ingredients could approximate many different scents. His design keeps the total flow constant and varies the proportion drawn from each source. The offline prototype calculates a recipe for each target chemical profile.
+
+Codex helped assess feasibility, implement the model, and run the benchmark. Jinchao reviewed the calculations and results.
 
 The benchmark used 1,293 profiles to set the sources, then tested 976 held-out profiles from entire food and drink categories. Any training profile that shared a source DOI with a held-out profile was excluded. The 203 premixed sources and the 203 corresponding single-compound sources both met the error threshold on the same 736 profiles.
 
