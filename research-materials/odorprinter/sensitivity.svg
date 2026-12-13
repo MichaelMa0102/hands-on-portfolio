@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 456" width="1080" height="456" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">OdorPrinter threshold sensitivity</title><desc id="desc">Number of held-out profiles meeting each of 40 total variation limits. The premix inventory goes from 163 at 19 percent to 736 at 20 percent. The single-compound counts are 731 and 736.</desc>
+<rect x="0" y="0" width="1080" height="456" rx="15" fill="#f8fbfa"/>
+<text x="32" y="42" font-size="29" font-weight="700" fill="#132f40" text-anchor="start">How many profiles meet the error limit?</text>
+<text x="32" y="75" font-size="20" font-weight="400" fill="#445e68" text-anchor="start">976 held-out profiles   /   203 sources per inventory</text>
+<path d="M90 364L659.4 364" stroke="#d1e1de" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="76" y="370" font-size="18" font-weight="400" fill="#445e68" text-anchor="end">0</text>
+<path d="M90 297.25L659.4 297.25" stroke="#d1e1de" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="76" y="303.25" font-size="18" font-weight="400" fill="#445e68" text-anchor="end">250</text>
+<path d="M90 230.5L659.4 230.5" stroke="#d1e1de" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="76" y="236.5" font-size="18" font-weight="400" fill="#445e68" text-anchor="end">500</text>
+<path d="M90 163.75L659.4 163.75" stroke="#d1e1de" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="76" y="169.75" font-size="18" font-weight="400" fill="#445e68" text-anchor="end">750</text>
+<path d="M90 103.41L659.4 103.41" stroke="#d1e1de" stroke-width="1.2" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="76" y="109.41" font-size="18" font-weight="400" fill="#445e68" text-anchor="end">976</text>
+<rect x="349.8" y="103.40799999999996" width="20.6" height="260.59200000000004" rx="0" fill="#f5e5d9"/>
+<text x="90" y="393" font-size="17" font-weight="400" fill="#445e68" text-anchor="middle">1%</text>
+<text x="148.4" y="393" font-size="17" font-weight="400" fill="#445e68" text-anchor="middle">5%</text>
+<text x="221.4" y="393" font-size="17" font-weight="400" fill="#445e68" text-anchor="middle">10%</text>
+<text x="294.4" y="393" font-size="17" font-weight="400" fill="#445e68" text-anchor="middle">15%</text>
+<text x="367.4" y="393" font-size="17" font-weight="700" fill="#445e68" text-anchor="middle">20%</text>
+<text x="440.4" y="393" font-size="17" font-weight="400" fill="#445e68" text-anchor="middle">25%</text>
+<text x="513.4" y="393" font-size="17" font-weight="400" fill="#445e68" text-anchor="middle">30%</text>
+<text x="586.4" y="393" font-size="17" font-weight="400" fill="#445e68" text-anchor="middle">35%</text>
+<text x="659.4" y="393" font-size="17" font-weight="400" fill="#445e68" text-anchor="middle">40%</text>
+<text x="376" y="433" font-size="19" font-weight="600" fill="#445e68" text-anchor="middle">Maximum total variation (TV)</text>
+<path d="M90 364L104.6 364L119.2 364L133.8 363.73L148.4 363.73L163 363.47L177.6 363.47L192.2 363.47L206.8 362.93L221.4 362.93L236 362.93L250.6 362.93L265.2 362.13L279.8 361.33L294.4 358.39L309 352.79L323.6 347.98L338.2 334.9L352.8 320.48L367.4 167.49L382 165.08L396.6 164.02L411.2 163.22L425.8 162.68L440.4 159.74L455 158.94L469.6 158.68L484.2 156.27L498.8 155.47L513.4 154.94L528 153.6L542.6 152L557.2 150.93L571.8 149.87L586.4 149.06L601 148L615.6 147.2L630.2 145.06L644.8 143.46L659.4 142.66" stroke="#bc471e" stroke-width="4.8" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<path d="M90 270.28L104.6 258.27L119.2 244.12L133.8 231.57L148.4 223.02L163 215.28L177.6 207L192.2 201.4L206.8 196.06L221.4 192.59L236 188.05L250.6 183.77L265.2 180.04L279.8 177.63L294.4 176.3L309 174.7L323.6 172.56L338.2 170.69L352.8 168.82L367.4 167.49L382 165.62L396.6 164.82L411.2 163.75L425.8 162.68L440.4 161.35L455 160.28L469.6 159.21L484.2 157.34L498.8 156.54L513.4 155.21L528 154.67L542.6 153.6L557.2 152.8L571.8 150.67L586.4 150.67L601 149.87L615.6 148.8L630.2 147.73L644.8 146.13L659.4 145.86" stroke="#006c67" stroke-width="3.6" stroke-dasharray="8 6" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<circle cx="352.8" cy="320.48" r="7" fill="#bc471e" stroke="#fff" stroke-width="2.5"/>
+<circle cx="352.8" cy="168.82" r="6" fill="#006c67" stroke="#fff" stroke-width="2.5"/>
+<circle cx="367.4" cy="167.49" r="7" fill="#bc471e" stroke="#fff" stroke-width="2.5"/>
+<text x="339.8" y="321.48" font-size="19" font-weight="700" fill="#bc471e" text-anchor="end">163</text>
+<text x="378.4" y="195.49" font-size="19" font-weight="700" fill="#bc471e" text-anchor="start">736</text>
+<path d="M703 89L703 414" stroke="#d1e1de" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="735" y="116" font-size="19" font-weight="500" fill="#445e68" text-anchor="start">TV limit</text>
+<text x="932" y="116" font-size="21" font-weight="700" fill="#132f40" text-anchor="end">19%</text>
+<text x="1037" y="116" font-size="21" font-weight="700" fill="#132f40" text-anchor="end">20%</text>
+<path d="M735 130L1040 130" stroke="#d1e1de" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="735" y="166" font-size="20" font-weight="700" fill="#bc471e" text-anchor="start">Premix</text>
+<text x="932" y="166" font-size="23" font-weight="700" fill="#bc471e" text-anchor="end">163</text>
+<text x="1037" y="166" font-size="23" font-weight="700" fill="#bc471e" text-anchor="end">736</text>
+<text x="735" y="205" font-size="20" font-weight="700" fill="#006c67" text-anchor="start">Single</text>
+<text x="932" y="205" font-size="23" font-weight="700" fill="#006c67" text-anchor="end">731</text>
+<text x="1037" y="205" font-size="23" font-weight="700" fill="#006c67" text-anchor="end">736</text>
+<path d="M735 232L1040 232" stroke="#d1e1de" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="735" y="269" font-size="20" font-weight="700" fill="#132f40" text-anchor="start">Mean TV across all profiles</text>
+<path d="M735 304L768 304" stroke="#bc471e" stroke-width="4.8" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="780" y="310" font-size="19" font-weight="400" fill="#132f40" text-anchor="start">Premix</text>
+<text x="1037" y="310" font-size="21" font-weight="700" fill="#bc471e" text-anchor="end">26.39%</text>
+<path d="M735 342L768 342" stroke="#006c67" stroke-width="3.6" stroke-dasharray="8 6" stroke-linejoin="round" stroke-linecap="round" fill="none"/>
+<text x="780" y="348" font-size="19" font-weight="400" fill="#132f40" text-anchor="start">Single compound</text>
+<text x="1037" y="348" font-size="21" font-weight="700" fill="#006c67" text-anchor="end">15.17%</text>
+<text x="735" y="393" font-size="18" font-weight="400" fill="#445e68" text-anchor="start">Lower mean TV is better.</text>
+</svg>
