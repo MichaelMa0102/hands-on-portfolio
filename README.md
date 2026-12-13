@@ -37,7 +37,9 @@ I estimated when I moved the peel. The first sharp change in resistance appeared
 <details>
 <summary>Planned V2 hardware · CAD views</summary>
 
-Jinchao used Codex, an AI assistant, to calculate the change in gas resistance for each trial. He reviewed the results alongside the sensor readings. Gas resistance fell in all ten recorded trials, with a median drop of 65.6%.
+| Hardware CAD layout (top view) | Expected V2 bench assembly (CAD render) |
+| --- | --- |
+| ![Top-down CAD layout of the V2 electronic nose](images/electronic-nose-v2-top-view.png) | ![Isometric CAD render of the planned V2 bench assembly](images/electronic-nose-v2-assembly.png) |
 
 [View the V2 design files](https://github.com/MichaelMa0102/electronic_nose/blob/7fb91bf1d479b2efdcf0fdb14605341f05d93994/README.md#v2-hardware-design)
 
